@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://petrus1982.github.io/sitemap.xml
+Sitemap: https://petrus1982.github.io/FotoSfoltimento/sitemap.xml
