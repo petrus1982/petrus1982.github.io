@@ -19,3 +19,5 @@ Published release references checked on 24 December 2026. Update versioned downl
 - https://petrus1982.github.io/comunicazione/ — https://petrus1982.github.io/en/media/
 
 When adding a bilingual article, create reciprocal canonical/hreflang links and add both URLs to sitemap.xml. Retain the Google verification tag on the home page and the existing FotoSfoltimento site URLs.
+
+- Official YouTube channel / Canale YouTube ufficiale: https://www.youtube.com/@PietroMorenaSoftware
